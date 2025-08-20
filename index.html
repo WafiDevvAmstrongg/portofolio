@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>Batozar</title>
+  <style>
+    /* Global Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0b2a1a, #000000);
+      color: #b0eacd;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: center;
+      padding: 20px 0;
+      background-color: #042712;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+    }
+
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .link a {
+      text-decoration: none;
+      color: #b0eacd;
+      font-weight: bold;
+      font-size: 22px;
+      transition: color 0.3s ease;
+      cursor: pointer;
+    }
+
+    .link a:hover {
+      color: #71d18e;
+    }
+
+    /* Main Container */
+    .main-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    /* Image Styling */
+    .image img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 7px solid #3f7d54;
+      box-shadow: 0 0 0 10px #134627;
+      margin-bottom: 20px;
+    }
+
+    /* Content Section */
+    .content {
+      text-align: center;
+      max-width: 500px;
+    }
+
+    .content h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #b0eacd;
+    }
+
+    .content h1 .static-text {
+      margin-right: 8px;
+    }
+
+    .content h1 .changing-text {
+      color: #71d18e;
+      font-weight: 700;
+      opacity: 1;
+      transition: opacity 1.2s ease;
+      display: inline-block;
+      min-width: 120px;
+    }
+
+    /* Social Icons */
+    .social-icons a {
+      color: #b0eacd;
+      font-size: 1.4rem;
+      margin: 0 12px;
+      transition: color 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      color: #71d18e;
+    }
+
+    /* Skills Slide Container & About Section (hidden by default) */
+    #skills-section,
+    #about-section {
+      display: none;
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #134627;
+      padding: 20px;
+      border-radius: 8px;
+      color: #b0eacd;
+      box-shadow: 0 0 10px #71d18e;
+      line-height: 1.5;
+    }
+
+    /* Slide content */
+    .slide {
+      display: none;
+      font-size: 20px;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    /* Slide navigation buttons */
+    .slide-buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .slide-buttons button {
+      background-color: #71d18e;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 4px;
+      font-weight: bold;
+      color: #042712;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .slide-buttons button:hover {
+      background-color: #a5f1b0;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="links">
+      <div class="link"><a href="#" id="home-link">Home</a></div>
+      <div class="link"><a href="#" id="about-link">About</a></div>
+      <div class="link"><a href="#" id="skills-link">Skills</a></div>
+      <div class="link"><a href="#" id="service-link">Service</a></div>
+      <div class="link"><a href="#" id="blogs-link">Blogs</a></div>
+    </div>
+  </nav>
+
+  <section>
+    <!-- Home -->
+    <div class="main-container" id="main-container">
+      <div class="image">
+        <img src="main-removebg-preview.png" alt="Profile Picture" />
+      </div>
+      <div class="content">
+        <h1>
+          <span class="static-text">Hey I'm</span>
+          <span class="changing-text" id="changing-text">Batozar</span>
+        </h1>
+        <div class="typewriter"><span></span></div>
+        <div class="social-icons">
+          <a href="https://github.com/WafiDevvAmstrongg" title="github" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i></a>
+          <a href="#" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/uddnnn__?igsh=MWFtenQ3bWsxMGNlaA==" title="Instagram" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+   <!-- About -->
+<div id="about-section" class="about">
+  <div class="about-card">
+    <div class="about-image">
+      <img src="main-removebg-preview.png" alt="Foto Profil" />
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        Nama saya Wafi Udin, saya lulusan SMK TI PELITA NUSANTARA. 
+        Saya senang mencoba hal-hal baru terutama di dunia Cyber. 
+        Saya suka sekali bermain tentang Jaringan dan Kali Linux, 
+        terutama bug bounty dan Data analyst.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Skills Section -->
+    <div id="skills-section">
+      <h2>My Skills</h2>
+      <div class="slide active" id="slide-1">
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+      <div class="slide" id="slide-2">
+        <p>PHP, Laravel, MySQL</p>
+      </div>
+      <div class="slide" id="slide-3">
+        <p>Cybersecurity, Ethical Hacking</p>
+      </div>
+      <div class="slide-buttons">
+        <button id="prev-slide">Prev</button>
+        <button id="next-slide">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Text animation for changing text "Batozar, Developer, Cybersecurity"
+    const texts = ["Batozar", "Developer", "Cybersecurity"];
+    let count = 0;
+    const changingText = document.getElementById('changing-text');
+
+    function changeText() {
+      changingText.style.opacity = 0;
+      setTimeout(() => {
+        count = (count + 1) % texts.length;
+        changingText.textContent = texts[count];
+        changingText.style.opacity = 1;
+      }, 1200);
+    }
+    setInterval(changeText, 4000);
+
+    // Slide show for skills
+    const skillsLink = document.getElementById('skills-link');
+    const mainContainer = document.getElementById('main-container');
+    const skillsSection = document.getElementById('skills-section');
+    const aboutSection = document.getElementById('about-section');
+
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+    }
+
+    document.getElementById('next-slide').addEventListener('click', () => {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    });
+
+    document.getElementById('prev-slide').addEventListener('click', () => {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    });
+
+    // Navigation handlers
+    skillsLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      mainContainer.style.display = 'none';
+      aboutSection.style.display = 'none';
+      skillsSection.style.display = 'block';
+    });
+
+    document.getElementById('about-link').addEventListener('click', (e) => {
+      e.preventDefault();
+      mainContainer.style.display = 'none';
+      skillsSection.style.display = 'none';
+      aboutSection.style.display = 'block';
+    });
+
+    // Clicking "Home" to show main container again
+    document.getElementById('home-link').addEventListener('click', (e) => {
+      e.preventDefault();
+      mainContainer.style.display = 'flex';
+      skillsSection.style.display = 'none';
+      aboutSection.style.display = 'none';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #3a0063; /* Dark Purple */
+  color: #d8bfd8; /* Light purple for text */
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  background-color: #3a0063; /* Dark Purple */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.link a {
+  text-decoration: none;
+  color: #d8bfd8;
+  font-weight: bold;
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.link a:hover {
+  color: #e0bbff;
+}
+
+/* Main Container */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Image Styling */
+.image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 7px solid #d2b48c;
+  box-shadow: 0 0 0 10px #f1ede6;
+  margin-bottom: 20px;
+}
+
+/* Content Section */
+.content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.content h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #d8bfd8;
+}
+
+.content h1 span {
+  color: #e0bbff; /* highlight color for changing text */
+}
+
+.typewriter span {
+  font-size: 16px;
+  color: #e0bbff;
+}
+
+/* Social Icons */
+.social-icons a {
+  color: #d8bfd8;
+  font-size: 1.4rem;
+  margin: 0 12px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #e0bbff;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.about-card {
+  display: flex;
+  align-items: center;
+  background: #3a0063;
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 900px;
+  box-shadow: 0 0 15px rgba(224, 187, 255, 0.4);
+}
+
+.about-image img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-right: 25px;
+  border: 5px solid #d2b48c;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.about-text h2 {
+  color: #e0bbff;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.about-text p {
+  color: #d8bfd8;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Responsive About */
+@media (max-width: 768px) {
+  .about-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}
